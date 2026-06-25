@@ -1,0 +1,14 @@
+spring:
+  cloud:
+    inetutils.preferred-networks: 172
+xxl-job:
+  enable: true
+  access-token: default_token
+  admin:
+    address: http://192.168.101.68:8088/xxl-job-admin
+  executor:
+    appName: ${spring.application.name}
+    #ip: 172.17.0.170
+    port: ${xxl-job.port}
+    # 执行器日志文件保存天数 [选填] ： 过期日志自动清理, 限制值大于等于3时生效; 否则, 如-1, 关闭自动清理功能
+    log-retention-days: 30

@@ -1,0 +1,17 @@
+jzo2o:
+  jwt-key: customer
+  token-key:
+    "1": customer
+    "2": customer
+    "3": customer
+    "4": operation
+    operation-jwt-tool-key: operation
+    customer-jwt-tool-key: customer
+  trade:
+    aliEnterpriseId: 2088241317544335
+    wechatEnterpriseId: 1561414331
+  job:
+    refundOrderCount: 100
+    overTimePayOrderCount: 100
+xxl-job:
+  port: 21600

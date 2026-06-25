@@ -1,0 +1,5 @@
+rabbit-mq:
+    enable: true
+xxl-job:
+  executor:
+    port: 11608

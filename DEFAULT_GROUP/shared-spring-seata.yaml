@@ -1,0 +1,39 @@
+seata:
+  data-source-proxy-mode: AT
+  registry:
+    type: nacos
+    nacos:
+      server-addr: 192.168.101.68:8848
+      namespace: 75a593f5-33e6-4c65-b2a0-18c403d20f63
+      group: DEFAULT_GROUP
+      application: seata-server
+      username: nacos
+      password: nacos
+  tx-service-group: jzo2o-seata # 事务组名称
+  # rm:
+  #   default:
+  #     datasource: jzo2o-orders-0
+  service:
+    vgroup-mapping: # 事务组与cluster的映射关系
+      jzo2o-seata: default
+    # tm:
+    #   defaultGlobalTransactionName: jzo2o-orders-0
+    # jzo2o-orders-0:
+    #   txServiceGroup: jzo2o-seata
+    #   enableDegrade: false
+    #   disableGlobalTransaction: true
+    #   degradeCheck: true
+    #   grouplist: 172.17.2.58:8091
+    # jzo2o-orders-1:
+    #   txServiceGroup: jzo2o-seata
+    #   enableDegrade: false
+    #   disableGlobalTransaction: true
+    #   degradeCheck: true
+    #   grouplist: 172.17.2.58:8091    
+    # jzo2o-orders-2:
+    #   txServiceGroup: jzo2o-seata
+    #   enableDegrade: false
+    #   disableGlobalTransaction: true
+    #   degradeCheck: true
+    #   grouplist: 172.17.2.58:8091    
+    

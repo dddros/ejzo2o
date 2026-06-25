@@ -1,0 +1,23 @@
+ali:
+  oss:
+    enable: true
+    endpoint: oss-cn-hangzhou.aliyuncs.com
+    accessKeyId: xx
+    accessKeySecret: xx
+    bucketName: yjy-xzbjzfw-oss
+spring:
+    servlet:
+        multipart:
+            enabled: true
+            max-file-size: 20MB
+            max-request-size: 30MB
+tencent:
+    wechat:
+        enable: true
+        app-id: wx0fe49dab12497b3c
+        secret: 107ec17bf25c8f35cd8e7f2500e63d52
+amap:
+    enable: true
+    key: xx
+jzo2o:
+    jwt-key: operation

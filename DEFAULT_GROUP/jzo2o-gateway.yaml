@@ -1,0 +1,10 @@
+jzo2o:
+    token-key:
+        "1": customer
+        "2": customer
+        "3": customer
+        "4": operation
+        operation-jwt-tool-key: operation
+        customer-jwt-tool-key: customer
+evaluation:
+  host: http://192.168.101.1:11201

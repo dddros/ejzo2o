@@ -1,0 +1,7 @@
+jzo2o:
+  es:
+    host: 192.168.101.68
+    port: 9200
+xpack:
+  security:
+    enabled: true

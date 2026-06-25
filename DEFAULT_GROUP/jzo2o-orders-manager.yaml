@@ -1,0 +1,43 @@
+spring:
+  datasource:
+    driver-class-name: org.apache.shardingsphere.driver.ShardingSphereDriver
+    url: jdbc:shardingsphere:classpath:shardingsphere-jdbc-${spring.profiles.active}.yml
+# spring:
+  cloud:
+    sentinel:
+      transport:
+        # 供sentinel dashboard平台访问端口
+        port: 8719
+        # sentinel控制台
+        dashboard: 192.168.101.1:8087
+        #服务启动直接建立心跳连接
+      eager: true
+mybatis-plus:
+  configuration:
+    default-enum-type-handler: com.baomidou.mybatisplus.core.handlers.MybatisEnumTypeHandler
+  page:
+    max-limit: 1000
+  global-config:
+    field-strategy: 0
+    db-config:
+      logic-delete-field: isDeleted
+      id-type: assign_id
+xxl-job:
+  port: 9998
+canal:
+    enable: true
+    sync:
+        application-name: ${spring.application.name}
+    rabbit-mq:
+        routing-keys: canal-mq-jzo2o-orders-manager
+        exchange: exchange.canal-jzo2o
+        queue: canal-mq-jzo2o-orders-manager
+rabbit-mq:
+    enable: true
+jzo2o:
+  trade:
+    aliEnterpriseId: 2088241317544335
+    wechatEnterpriseId: 1561414331
+  job:
+    autoEvaluateCount: 100
+  openPay: false

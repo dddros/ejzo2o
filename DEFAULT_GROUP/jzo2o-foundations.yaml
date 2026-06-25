@@ -1,0 +1,15 @@
+jzo2o:
+    jwt-key: customer
+
+rabbit-mq:
+    enable: true
+canal:
+  enable: true
+  sync:
+    application-name: ${spring.application.name}
+  rabbit-mq:
+    routing-keys: canal-mq-jzo2o-data-search,canal-mq-jzo2o-order
+    exchange: exchange.canal-jzo2o
+    queue: canal-mq-jzo2o-data-search
+xxl-job:
+  port: 11603

@@ -1,0 +1,17 @@
+jzo2o:
+  job:
+    refund:
+      count: 100
+    trading:
+      count: 100
+  qrcode:
+    back-color: '#ffffff'
+    error-correction-level: M
+    fore-color: '#000000'
+    height: 300
+    margin: 2
+    width: 300
+xxl-job:
+  port: 11604
+rabbit-mq:
+    enable: true

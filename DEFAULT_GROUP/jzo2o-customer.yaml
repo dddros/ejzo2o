@@ -1,0 +1,44 @@
+jzo2o:
+  jwt-key: customer
+  evaluation: 
+    appId: 650d6c001235c74ad5ac7bc5
+    # 【安全提示】：原有的极长 RSA 私钥已替换为占位符
+    accessKeyId: "your_evaluation_access_key_id"
+    accessKeySecret: "your_evaluation_access_key_secret"
+    domain: http://192.168.101.1:11201
+    #domain: http://192.168.101.1:11500/evaluationapi
+    #domain: http://127.0.0.1:11500/evaluationapi
+    serveItem:
+      targetTypeId: 38
+    serveProvider:
+      targetTypeId: 39
+amap:
+  enable: true
+  # 【安全提示】：高德地图 API Key 已脱敏
+  key: "your_amap_api_key" 
+ali:
+  oss:
+    enable: true
+    endpoint: oss-cn-hangzhou.aliyuncs.com 
+    # 【安全提示】：阿里云 AK/SK 已脱敏（此为触发 GitHub 拦截的源头）
+    accessKeyId: "your_aliyun_access_key_id"
+    accessKeySecret: "your_aliyun_access_key_secret"
+    bucketName: yjy-xzbjzfw-oss
+spring:
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 20MB
+      max-request-size: 30MB
+canal:
+  enable: true
+  sync:
+    application-name: ${spring.application.name}
+  rabbit-mq:
+    routing-keys: canal-mq-jzo2o-customer
+    exchange: exchange.canal-jzo2o
+    queue: canal-mq-jzo2o-customer
+rabbit-mq:
+  enable: true
+xxl-job:
+  port: 11602

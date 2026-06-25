@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    driver-class-name: org.apache.shardingsphere.driver.ShardingSphereDriver
+    url: jdbc:shardingsphere:classpath:shardingsphere-jdbc-${spring.profiles.active}.yml
+mybatis-plus:
+  configuration:
+    default-enum-type-handler: com.baomidou.mybatisplus.core.handlers.MybatisEnumTypeHandler
+  page:
+    max-limit: 1000
+  global-config:
+    field-strategy: 0
+    db-config:
+      logic-delete-field: isDeleted
+      id-type: assign_id
